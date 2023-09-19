@@ -19,6 +19,14 @@ https://github.com/UQdeco3500/FifthSense/tree/master/Stand-up%201
 
 # Design Process
 
+We will be following an Agile methodology which is:
+
+Plan -> Design -> Develop -> Test -> Deploy -> Review
+
+We firstly find out more related literatures about gaming addiction or to ask professional psychologists to get some theoretical counselling if required. We will also collect quantitative and qualitative data to design the prototype by doing interviews and doing surveys. We would be designing Low-fidelity and Medium-fidelity prototype using Figma which is expected to change based on user testing. We will be implementing backend using Javascript and React to involve the interactive behaviour which we will then integrate with our Medium-Fidelity to make a High-Fidelity prototype. The link involving all the design process articles is present below. 
+
+https://github.com/UQdeco3500/FifthSense/tree/master/Design%20Process
+
 ## Changes to plan
 
 
