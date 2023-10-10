@@ -15,11 +15,14 @@ https://github.com/UQdeco3500/FifthSense/tree/master/Stand-up%201
 
 Interviews: https://github.com/UQdeco3500/FifthSense/wiki/First_Ver_Interview
 
-Prototype: https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0%3A1&mode=design&t=1rf4YR6GMFmuvh4V-1
+Initial Prototype: https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0%3A1&mode=design&t=1rf4YR6GMFmuvh4V-1
 
 
 # Stand-up Two
 
+For this stand up we decided to change the initial design of the prototype from being a time controlled application to a persuasive application which asks users to focus on other activities instead of just stopping the gaming session. After analysing the user testing results from stand up 1 and also working on the colour scheme of the application, we decided to go with a very basic approach which uses an initial dashboard, an interactive chat feature and a persuasive award system. The work for the complete documentation in is progress and also 2 of the team members are working on the design of the poster. Our future goals contain user testing and evaluation. The link to the final prototype is below.
+
+Final Prototype: https://www.figma.com/file/dN5YNL2Y2ILccOFwlKSSky/Untitled-(1)?type=design&node-id=0%3A1&mode=design&t=OhsDoPCkOdGSD8Au-1
 
 # Design Process
 
