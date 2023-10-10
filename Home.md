@@ -24,6 +24,7 @@ For this stand up we decided to change the initial design of the prototype from 
 
 Final Prototype: https://www.figma.com/file/dN5YNL2Y2ILccOFwlKSSky/Untitled-(1)?type=design&node-id=0%3A1&mode=design&t=OhsDoPCkOdGSD8Au-1
 
+
 # Design Process
 
 We will be following an Agile methodology which is:
