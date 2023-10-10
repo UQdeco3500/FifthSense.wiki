@@ -63,5 +63,7 @@ Consequently, as stated above we were able to implement the following features:
 - The work is marked as accomplished if it has been completed successfully and within the allotted time. Users will have access to additional bonus incentives when they hit certain milestones by completing a predetermined number of activities.
 - Additionally, they may join a chat room, which motivates them to engage in more activities. 
 
+One additional feature which was added to increase awareness amongst users was the news feature. By clicking on news the user will be redirected to the latest news page where they can read all about gaming addiction. 
+
 
 # Ethical Considerations
