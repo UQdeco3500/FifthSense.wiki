@@ -38,8 +38,9 @@ Changes to Plan: https://github.com/UQdeco3500/FifthSense/wiki/Changes-to-Design
 
 # Weekly Work
 
+Contribution:
 
-# Design Proposal
+Plan:
 
 
 # Ethical Considerations and References
