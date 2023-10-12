@@ -4,13 +4,13 @@ Welcome to the FifthSense wiki!
 
 # Prototype Information and Instruction 
 
-About Prototype: 
+About Prototype: https://github.com/UQdeco3500/FifthSense/wiki/About-our-Prototype
 
-Initial design:
+Initial design: https://github.com/UQdeco3500/FifthSense/wiki/Initial_Design
 
-Final Design:
+Final Design: https://github.com/UQdeco3500/FifthSense/wiki/Final-Design
 
-Instructions: 
+Instructions: https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions
 
 # Problem Space / Domain Space
 
