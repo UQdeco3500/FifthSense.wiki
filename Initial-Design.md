@@ -9,14 +9,14 @@ After searching the literature and getting the results of the interviews, our gr
 ### Home:
 ![dashboard](https://github.com/UQdeco3500/FifthSense/assets/76726961/ef52131c-94a2-4203-b2db-e17704a4cdba)
 
-### Goal 
+### Goal:
 ![goal](https://github.com/UQdeco3500/FifthSense/assets/76726961/3e4f0df7-be64-49d3-9f07-76a32f43d5b6)
 
-### Setting
+### Setting:
 ![setting](https://github.com/UQdeco3500/FifthSense/assets/76726961/6c8234c4-9f1a-4a08-8f2b-a90fe05b5b59)
 
-### Time Management & Rewards
+### Time Management & Rewards:
 <img width="964" alt="Clock for Time management _ Reward" src="https://github.com/UQdeco3500/FifthSense/assets/76726961/1ef36548-d920-4e17-874e-c9bb58f83880">
 
-### Music
+### Music;
 ![music](https://github.com/UQdeco3500/FifthSense/assets/76726961/a46069e2-91d5-4144-88b5-3e86648d9e26)
