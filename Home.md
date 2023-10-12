@@ -4,6 +4,14 @@ Welcome to the FifthSense wiki!
 
 # Prototype Information and Instruction 
 
+About Prototype: 
+
+Initial design:
+
+Final Design:
+
+Instructions: 
+
 # Problem Space / Domain Space
 
 # Design Process
