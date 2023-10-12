@@ -20,22 +20,23 @@ We will be following an Agile methodology which is:
 
 Plan -> Design -> Develop -> Test -> Deploy -> Review
 
-We firstly find out more related literatures about gaming addiction or to ask professional psychologists to get some theoretical counselling if required. We will also collect quantitative and qualitative data to design the prototype by doing interviews and doing surveys. We would be designing Low-fidelity and Medium-fidelity prototype using Figma which is expected to change based on user testing. We will be implementing backend using Javascript and React to involve the interactive behaviour which we will then integrate with our Medium-Fidelity to make a High-Fidelity prototype. The link involving all the design process articles is present below. 
+We firstly find out more related literatures about gaming addiction or to ask professional psychologists to get some theoretical counselling if required. We will also collect quantitative and qualitative data to design the prototype by doing interviews and doing surveys. We would be designing Low-fidelity and Medium-fidelity prototype using Figma which is expected to change based on user testing. We will be implementing backend using Javascript and React to involve the interactive behaviour which we will then integrate with our Medium-Fidelity to make a High-Fidelity prototype.
 
-Initial design: https://github.com/UQdeco3500/FifthSense/wiki/Initial_Design
-https://github.com/UQdeco3500/FifthSense/tree/master/Design%20Process
+Our Design revolves around controlling gaming addiction. After doing exemplary research, we have drawn out a design proposal for the prototype we are gonna make.
 
-## Changes to plan
+https://docs.google.com/presentation/d/1n1g4xSKvRRxYg50b2CZ24mX4L9HB6van
 
+Stand-Up 1: https://github.com/UQdeco3500/FifthSense/wiki/Stand%E2%80%90Up-1
+
+Stand-Up 2: https://github.com/UQdeco3500/FifthSense/wiki/Stand%E2%80%90Up-2
+
+Changes to Plan: https://github.com/UQdeco3500/FifthSense/wiki/Changes-to-Design-Plan
 
 
 # Weekly Work
 
 # Design Proposal
 
-Our Design revolves around controlling gaming addiction. After doing exemplary research, we have drawn out a design proposal for the prototype we are gonna make.
-
-https://docs.google.com/presentation/d/1n1g4xSKvRRxYg50b2CZ24mX4L9HB6van
 
 
 # Stand-up One
