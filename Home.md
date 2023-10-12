@@ -2,6 +2,7 @@ Welcome to the FifthSense wiki!
 
 # Promotional Material
 
+
 # Prototype Information and Instruction 
 
 About Prototype: https://github.com/UQdeco3500/FifthSense/wiki/About-our-Prototype
@@ -12,7 +13,9 @@ Final Design: https://github.com/UQdeco3500/FifthSense/wiki/Final-Design
 
 Instructions: https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions
 
+
 # Problem Space / Domain Space
+
 
 # Design Process
 
@@ -34,6 +37,7 @@ Changes to Plan: https://github.com/UQdeco3500/FifthSense/wiki/Changes-to-Design
 
 
 # Weekly Work
+
 
 # Design Proposal
 
