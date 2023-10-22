@@ -38,9 +38,7 @@ Our Design revolves around controlling gaming addiction. After doing exemplary r
 * ### [Changes to Plan](https://github.com/UQdeco3500/FifthSense/wiki/Changes-to-Design-Plan)
 
 
-# Weekly Work
-
-* ### [Weekly Contribution](https://github.com/UQdeco3500/FifthSense/wiki/Team-Contribution)
+# [Weekly Contribution](https://github.com/UQdeco3500/FifthSense/wiki/Team-Contribution)
 
 
 # [Ethical Considerations](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations)
