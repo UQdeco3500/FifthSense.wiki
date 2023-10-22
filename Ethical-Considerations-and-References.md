@@ -1,5 +1,5 @@
 # Ethical Issues
-1. Privacy > 
+1. Privacy  
 Tracking user activities and Collecting users' personal data (such as game time, task completion status and activity data) may raise privacy issues. Users need to know how their data will be used, stored, and protected. Users need to know how their data will be used, stored, processed and managed.
 2. Data Security 
 Users' personal information may be exposed to the risk of leakage and abuse.
