@@ -2,16 +2,20 @@ Welcome to the FifthSense wiki!
 
 # Promotional Material
 
+Poster:
+Storyboard:
+
+
 
 # Prototype Information and Instruction 
 
-About Prototype: https://github.com/UQdeco3500/FifthSense/wiki/About-our-Prototype
+* [About Prototyp](https://github.com/UQdeco3500/FifthSense/wiki/About-our-Prototype)
 
-Initial design: https://github.com/UQdeco3500/FifthSense/wiki/Initial_Design
+* [Initial design](https://github.com/UQdeco3500/FifthSense/wiki/Initial_Design)
 
-Final Design: https://github.com/UQdeco3500/FifthSense/wiki/Final-Design
+* [Final design](https://github.com/UQdeco3500/FifthSense/wiki/Final-Design)
 
-Instructions: https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions
+* [Instructions](https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions)
 
 
 # Problem Space / Domain Space
