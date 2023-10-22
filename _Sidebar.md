@@ -7,7 +7,7 @@
 
 
 ## [Prototype Information and Instruction](https://github.com/UQdeco3500/FifthSense/wiki#prototype-information-and-instruction)
-### * [Initial design](https://github.com/UQdeco3500/FifthSense/wiki/Initial-Design)
+* ### [Initial design](https://github.com/UQdeco3500/FifthSense/wiki/Initial-Design)
 ### * [Final design](https://github.com/UQdeco3500/FifthSense/wiki/Final-Design)
 ### * [Instructions](https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions)
 
