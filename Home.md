@@ -38,7 +38,7 @@ Changes to Plan: https://github.com/UQdeco3500/FifthSense/wiki/Changes-to-Design
 
 # Weekly Work
 
-Contribution: https://github.com/UQdeco3500/FifthSense/wiki/Team-Contribution
+Weekly Contribution: https://github.com/UQdeco3500/FifthSense/wiki/Team-Contribution
 
 
 
