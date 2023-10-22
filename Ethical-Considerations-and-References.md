@@ -8,4 +8,15 @@ Chatroom could potentially become venues for inappropriate behaviour or speech, 
 4. Autonomy  
 The application's purpose is to assist in time management, but it may also involve intervention in individuals' free will.
 5. Mental pressure  
-Our application may remind users of excessive gaming time, but caution must be taken to avoid applying excessive pressure, potentially leading to increased anxiety or stress.
+Our application may remind users of excessive gaming time, but caution must be taken to avoid applying excessive pressure, potentially leading to increased anxiety or stress. Moreover, providing news about gaming addiction may induce psychological pressure, especially for users with tendencies towards gaming addiction.
+# Measures
+1. Privacy
+We will provide a clear privacy policy, ensuring users understand how their activity data is handled and protected. Also, provide privacy protection options, such as anonymous use. 
+2. Data Security  
+Ensuring the security and confidentiality of user data is an important ethical issue. Appropriate security measures should be taken to prevent data leaks or misuse.  
+3. Behaviours  
+We would establish clear community rules and oversight mechanisms to ensure a positive and healthy chatroom environment.  
+4. Autonomy  
+Empower users with the choice to use the application and how they use it, avoiding excessive intervention. Additionally, they can decide which personal data could be collected, or whether be traced activities.  
+5. Mental pressure  
+Provide mental health resources and links, encouraging users to seek professional mental health support. Besides, offer balanced information, emphasizing the importance of healthy gaming habits would be more acceptable.  
