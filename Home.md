@@ -48,4 +48,4 @@ We provide an assessment of the ethical risks, impacts, and mitigation measures 
 
 
 # [References](https://github.com/UQdeco3500/FifthSense/wiki/References)
-Literature referenced by the team during the design of the prototype
+Literature referenced by the team during the design of the prototype.
