@@ -40,7 +40,6 @@ Changes to Plan: https://github.com/UQdeco3500/FifthSense/wiki/Changes-to-Design
 
 Contribution: https://github.com/UQdeco3500/FifthSense/wiki/Team-Contribution
 
-Plan: https://github.com/UQdeco3500/FifthSense/wiki/Weekly-Plan
 
 
 # [Ethical Considerations and References](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations-and-References)
