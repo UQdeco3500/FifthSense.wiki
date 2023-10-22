@@ -9,7 +9,7 @@ Chatroom could potentially become venues for inappropriate behaviour or speech, 
 The application's purpose is to assist in time management, but it may also involve intervention in individuals' free will.
 5. Mental pressure  
 Our application may remind users of excessive gaming time, but caution must be taken to avoid applying excessive pressure, potentially leading to increased anxiety or stress. Moreover, providing news about gaming addiction may induce psychological pressure, especially for users with tendencies towards gaming addiction.
-### Measures
+### Future Improvements
 1. Privacy  
 We will provide a clear privacy policy, ensuring users understand how their activity data is handled and protected. Also, provide privacy protection options, such as anonymous use. 
 2. Data Security  
