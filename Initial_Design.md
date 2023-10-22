@@ -1,2 +1,4 @@
-· [Low-Fidelity Prototype](https://github.com/UQdeco3500/FifthSense/tree/master/Prototype/Low-Fidelity%20Prototype)
+· Low-Fidelity Prototype:
+  [Clock for time management](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Clock%20for%20time%20management.png)
+
 
