@@ -39,6 +39,7 @@ Our Design revolves around controlling gaming addiction. After doing exemplary r
 
 
 # [Weekly Contribution](https://github.com/UQdeco3500/FifthSense/wiki/Team-Contribution)
+Weekly Contribution provides an overview of the accomplishments and contributions made over the past weeks, along with a forward-looking plan. This format helps to track progress, ensure alignment with overall objectives, and prioritize tasks effectively. Regular updates under this heading promote transparency, collaboration, and an organized workflow.
 
 
 # [Ethical Considerations](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations)
