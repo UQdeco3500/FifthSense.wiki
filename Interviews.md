@@ -1,7 +1,7 @@
 # Overview
 To better study the domain and user ideas. We have used survey and interviews in addition to literature search to understand the user's thoughts.
 # Interview Question & Results
-**Interview Script 1**
+### **Interview Script 1**
 
 Interviewer: Hello! Thank you for participating in this interview. Let's jump right in. How do you typically unwind after studying? Do you prefer playing games or doing something else?
 
@@ -34,12 +34,7 @@ Interviewee: I started off using it quite frequently, but over time, the novelty
 Interviewer: That's a common experience. What features do you believe a gaming addiction solution software should have, and which ones would you value the most?
 
 Interviewee: I think it should have features for time management and tracking usage. Also, adding achievement rewards could be helpful. In terms of social features, it could categorize and analyze which games are played most frequently and which ones users want to cut down on, based on their playtime.  
-  
-  
-  
-  
-  
-**Interview Script 2 ** 
+### **Interview Script 2** 
 Interviewer: Hello! It's great to have you here. Let's get started. After studying, how do you usually unwind? Do you prefer playing games or doing something else?
 
 Interviewee: I relax by playing games, watching videos, getting some rest, or doing some exercise.
@@ -75,7 +70,7 @@ Interviewee: I think it should provide guidance and enforce limits. For instance
 Interviewer: That sounds practical. Lastly, what are your thoughts on implementing a sharing system where you can showcase your achievements and potentially boost your motivation?
 
 Interviewee: I think it's a valuable feature. Sharing achievements can boost confidence and provide a sense of satisfaction, both for oneself and others who see it.  
-**Interview Script 3**
+### **Interview Script 3**
 Interviewer: After studying, how do you choose to relax? Is it usually through gaming or something else?
 
 Interviewee: I often relax by gaming, watching videos, or hanging out with friends.
