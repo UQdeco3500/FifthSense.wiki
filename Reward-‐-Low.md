@@ -1,0 +1,1 @@
+![Reward - Low](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Reward.png)
