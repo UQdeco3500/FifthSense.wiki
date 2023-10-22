@@ -7,7 +7,7 @@ Week 6 represented a pivotal moment in our course, and I am excited to share som
 
 Team Formation:
 
-To kick off the week, we divided into smaller groups, each comprising like-minded classmates. I had the privilege of joining a team that is brimming with enthusiasm and creativity. We commenced by sharing our individual interests and backgrounds, which greatly enhanced mutual understanding.
+To kick off the week, we divided into smaller groups, each comprising like-minded classmates. We had the privilege of joining a team that is brimming with enthusiasm and creativity. We commenced by sharing our individual interests and backgrounds, which greatly enhanced mutual understanding.
 
 Discovery of a Theme:
 
