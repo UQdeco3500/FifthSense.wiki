@@ -11,7 +11,7 @@ Welcome to the FifthSense wiki!
 
 * [About Prototype](https://github.com/UQdeco3500/FifthSense/wiki/About-our-Prototype)
 
-* [Initial design](https://github.com/UQdeco3500/FifthSense/wiki/Initial_Design)
+* [Initial design](https://github.com/UQdeco3500/FifthSense/wiki/Initial-Design)
 
 * [Final design](https://github.com/UQdeco3500/FifthSense/wiki/Final-Design)
 
