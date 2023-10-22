@@ -35,6 +35,9 @@ Interviewer: That's a common experience. What features do you believe a gaming a
 
 Interviewee: I think it should have features for time management and tracking usage. Also, adding achievement rewards could be helpful. In terms of social features, it could categorize and analyze which games are played most frequently and which ones users want to cut down on, based on their playtime.
 
+
+
+
 Interview Script 2
 Interviewer: Hello! It's great to have you here. Let's get started. After studying, how do you usually unwind? Do you prefer playing games or doing something else?
 
@@ -71,6 +74,8 @@ Interviewee: I think it should provide guidance and enforce limits. For instance
 Interviewer: That sounds practical. Lastly, what are your thoughts on implementing a sharing system where you can showcase your achievements and potentially boost your motivation?
 
 Interviewee: I think it's a valuable feature. Sharing achievements can boost confidence and provide a sense of satisfaction, both for oneself and others who see it.
+
+
 
 
 
