@@ -1,6 +1,5 @@
-Weekly team contribution
 
-**WEEK 6：Team Formation: Team Charter**
+** ### WEEK 6：Team Formation: Team Charter**
 
 Highlights of the Week:
 
@@ -28,7 +27,7 @@ The conclusion of Week 6 marks the dawn of a new beginning. With our team now es
 
 The experiences of this week have underscored the incredible potential of collaboration and creation, filling us with hope for the future. With the first step taken, we stand at the threshold of countless possibilities.
 
-**WEEK 7： Project Updates and Investigation Planning**
+** ### WEEK 7： Project Updates and Investigation Planning**
 
 Highlights of the Week:
 
@@ -57,7 +56,7 @@ In our brief 2-minute catch-up sessions with tutors, we discussed the current st
 This week was a pivotal moment in shaping our projects to be more domain-focused, particularly in addressing the critical issue of gaming addiction among college students. We are eager to leverage our findings to create user-centric solutions and help those in need effectively combat gaming addiction. The future holds the promise of meaningful impact within our chosen domain.
 
 
-Week 8: Ethical Considerations, Team Collaboration, and Stand-up Meeting Preparation
+### Week 8: Ethical Considerations, Team Collaboration, and Stand-up Meeting Preparation
 
 In Week 8, we placed a significant emphasis on ethical considerations related to our project, which is centered around combating gaming addiction. Here's a summary of our activities and discussions during these two weeks, with a focus on how ethics intersects with our project:
 
@@ -87,7 +86,7 @@ As a team, these weeks provided us with a deeper understanding of the ethical co
 
 This process has laid the foundation for a more conscientious and ethical approach to the development of our project as we move forward, ensuring that our efforts to combat gaming addiction are ethically sound and considerate of all stakeholders.
 
-**Week 9: Stand-ups, SoMo Check-in, and Prototyping**
+** ### Week 9: Stand-ups, SoMo Check-in, and Prototyping**
 
 Highlights of the Week:
 
@@ -122,7 +121,7 @@ Our discussions in the SoMo Check-in revealed a collective desire to delve deepe
 Overall, Week 9 was marked by productive Stand-up meetings, valuable user research findings, the definition of experience requirements, and the creation of non-functional prototypes. Our exploration of social and mobile computing, along with our presentation of Figma prototypes, enhanced our project's development and provided directions for further inquiry in the context of combating gaming addiction.
 
 
-**Week 10: SoMo Case Studies, Buddy Check, Team Review, Team Check-in**
+** ### Week 10: SoMo Case Studies, Buddy Check, Team Review, Team Check-in**
 
 Highlights of the Week:
 
@@ -153,7 +152,7 @@ Conclusion:
 Week 10 was marked by a series of important activities and a significant decision to pivot our app's features. We are committed to adapting to our users' evolving needs, and we believe that this change will have a positive impact on our efforts to combat game addiction. We are excited about the challenges and opportunities that lie ahead as we continue our work in this critical domain.
 
 
-**Week 11: Trade Show Preview, Final Grading Requirements, and Stand-ups**
+** ### Week 11: Trade Show Preview, Final Grading Requirements, and Stand-ups**
 
 Highlights of the Week:
 
@@ -180,7 +179,7 @@ As we approach the Trade Show and the final phases of our project, we are commit
 In summary, Week 11 was marked by significant updates regarding the Trade Show and final grading requirements. Our regular Stand-up meetings continue to be a valuable means of tracking our progress and addressing challenges, and we are dedicated to staying organized and focused as we work toward the successful culmination of our project.
 
 
-**Week 12: Trade Show Reminders, Prototype Evaluation Plan, and Social & Mobile Computing**
+** ### Week 12: Trade Show Reminders, Prototype Evaluation Plan, and Social & Mobile Computing**
 
 Highlights of the Week:
 
