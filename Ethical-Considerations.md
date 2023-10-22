@@ -20,7 +20,7 @@ We would establish clear community rules and oversight mechanisms to ensure a po
 Empower users with the choice to use the application and how they use it, avoiding excessive intervention. Additionally, they can decide which personal data could be collected, or whether be traced activities.  
 5. Mental pressure  
 Provide mental health resources and links, encouraging users to seek professional mental health support. Besides, offer balanced information, emphasizing the importance of healthy gaming habits would be more acceptable.  
-### Implication  
+### Implications  
 1. Self Growth  
 * Assisting university students in effectively managing their gaming time enables them to focus more on their studies, thereby improving academic performance.  
 * Additionally, weekly activity tracking helps users understand their behaviour patterns, allowing them to see how they allocate their time between gaming and other activities. This self-awareness helps in making adjustments and improvements.   
