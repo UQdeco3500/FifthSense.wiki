@@ -1,4 +1,4 @@
-# Low-Fidelity Prototype:
+### Low-Fidelity Prototype:
 * [Clock for time management](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Clock%20for%20time%20management.png)
 * [Find partners](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Find%20partners.PNG)
 * [Reward](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Reward.png)
@@ -9,7 +9,7 @@
 * [Music](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/music.PNG)
 * [Setting](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/setting.jpg)
 
-## Medium-Fidelity Prototype:
+### Medium-Fidelity Prototype:
 * [Reward](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/Reward-1.png)
 * [Daily goals completion](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/Reward.png)
 * [Goal](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/goal.jpg)
