@@ -1,6 +1,6 @@
 Welcome to the FifthSense wiki!
 
-> # Promotional Material
+# Promotional Material
 
 * ### [Poster](https://github.com/UQdeco3500/FifthSense/wiki/Poster)
 
