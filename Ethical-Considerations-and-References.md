@@ -1,4 +1,4 @@
-# Ethical Issues
+##  Ethical Issues
 1. Privacy  
 Tracking user activities and Collecting users' personal data (such as game time, task completion status and activity data) may raise privacy issues. Users need to know how their data will be used, stored, and protected. Users need to know how their data will be used, stored, processed and managed.
 2. Data Security  
@@ -9,7 +9,7 @@ Chatroom could potentially become venues for inappropriate behaviour or speech, 
 The application's purpose is to assist in time management, but it may also involve intervention in individuals' free will.
 5. Mental pressure  
 Our application may remind users of excessive gaming time, but caution must be taken to avoid applying excessive pressure, potentially leading to increased anxiety or stress. Moreover, providing news about gaming addiction may induce psychological pressure, especially for users with tendencies towards gaming addiction.
-# Measures
+##  Measures
 1. Privacy  
 We will provide a clear privacy policy, ensuring users understand how their activity data is handled and protected. Also, provide privacy protection options, such as anonymous use. 
 2. Data Security  
