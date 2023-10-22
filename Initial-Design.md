@@ -5,7 +5,7 @@ After searching the literature and getting the results of the interviews, our gr
 
 
 ### Low-Fidelity Prototype
-* [Clock for time management](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Clock%20for%20time%20management.png)
+* [Clock for time management](https://github.com/UQdeco3500/FifthSense/wiki/Clock-for-time-management-%E2%80%90-Low)
 * [Find partners](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Find%20partners.PNG)
 * [Reward](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Reward.png)
 * [Study room](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Study%20room.PNG)
