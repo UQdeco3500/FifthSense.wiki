@@ -74,8 +74,7 @@ Interviewee: I think it should provide guidance and enforce limits. For instance
 
 Interviewer: That sounds practical. Lastly, what are your thoughts on implementing a sharing system where you can showcase your achievements and potentially boost your motivation?
 
-Interviewee: I think it's a valuable feature. Sharing achievements can boost confidence and provide a sense of satisfaction, both for oneself and others who see it.
-
+Interviewee: I think it's a valuable feature. Sharing achievements can boost confidence and provide a sense of satisfaction, both for oneself and others who see it.  
 **Interview Script 3**
 Interviewer: After studying, how do you choose to relax? Is it usually through gaming or something else?
 
