@@ -15,7 +15,7 @@ We will provide a clear privacy policy, ensuring users understand how their acti
 2. Data Security  
 Ensuring the security and confidentiality of user data is an important ethical issue. Appropriate security measures should be taken to prevent data leaks or misuse.  
 3. Behaviours  
-We would establish clear community rules and oversight mechanisms to ensure a positive and healthy chatroom environment.  
+We would establish clear community rules and oversight mechanisms to ensure a positive and healthy chatroom environment. Offensive, insulting or discriminatory language will be banned. It is forbidden to publish pornographic, violent, disgusting, or illegal content. Sending meaningless repetitive information, advertisements and links will not be allowed. We aim to establish a friendly and relaxed atmosphere.  
 4. Autonomy  
 Empower users with the choice to use the application and how they use it, avoiding excessive intervention. Additionally, they can decide which personal data could be collected, or whether be traced activities.  
 5. Mental pressure  
