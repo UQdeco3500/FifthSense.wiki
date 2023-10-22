@@ -23,7 +23,7 @@ Welcome to the FifthSense wiki!
 
 # Design Process
 
-We will be following an Agile methodology which is:
+We will be following an Agile methodology which is:  
 
 Plan -> Design -> Develop -> Test -> Deploy -> Review
 
