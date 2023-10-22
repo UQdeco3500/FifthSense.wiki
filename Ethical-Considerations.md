@@ -22,7 +22,11 @@ Empower users with the choice to use the application and how they use it, avoidi
 Provide mental health resources and links, encouraging users to seek professional mental health support. Besides, offer balanced information, emphasizing the importance of healthy gaming habits would be more acceptable.  
 ### Implication  
 1. Self Growth  
-Assisting university students in effectively managing their gaming time enables them to focus more on their studies, thereby improving academic performance. Additionally, weekly activity tracking helps users understand their behaviour patterns, allowing them to see how they allocate their time between gaming and other activities. This self-awareness helps in making adjustments and improvements. By helping users balance gaming with other activities, the app encourages them to engage in beneficial pursuits such as exercise, socialization, and learning, which promotes healthy growth. Providing news related to gaming addiction raises awareness among users, helping them understand the risks and impacts of gaming addiction. This knowledge empowers them to better control their gaming time. Finally, assisting users in overcoming the challenges of gaming addiction reduces the risk of mental health issues such as anxiety and depression.
+* Assisting university students in effectively managing their gaming time enables them to focus more on their studies, thereby improving academic performance.  
+* Additionally, weekly activity tracking helps users understand their behaviour patterns, allowing them to see how they allocate their time between gaming and other activities. This self-awareness helps in making adjustments and improvements.   
+* By helping users balance gaming with other activities, the app encourages them to engage in beneficial pursuits such as exercise, socialization, and learning, which promotes healthy growth.   
+* Providing news related to gaming addiction raises awareness among users, helping them understand the risks and impacts of gaming addiction. This knowledge empowers them to better control their gaming time.   
+* Finally, assisting users in overcoming the challenges of gaming addiction reduces the risk of mental health issues such as anxiety and depression.
 2. Social Interaction  
 Sharing experiences and mutual support in the chat room fosters a supportive community, encouraging interaction and exchange among users.  
 3. Family Relationships  
