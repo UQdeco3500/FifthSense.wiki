@@ -1,0 +1,1 @@
+![Activity trace - High](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/Activity%20trace.png)
