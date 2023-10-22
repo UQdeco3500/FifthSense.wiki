@@ -31,13 +31,13 @@ We firstly find out more related literatures about gaming addiction or to ask pr
 
 Our Design revolves around controlling gaming addiction. After doing exemplary research, we have drawn out a design proposal for the prototype we are gonna make.
 
-Proposal: https://docs.google.com/presentation/d/1n1g4xSKvRRxYg50b2CZ24mX4L9HB6van
+[Proposal](https://docs.google.com/presentation/d/1n1g4xSKvRRxYg50b2CZ24mX4L9HB6van)
 
-Stand-Up 1: https://github.com/UQdeco3500/FifthSense/wiki/Stand%E2%80%90Up-1
+[Stand-Up 1](https://github.com/UQdeco3500/FifthSense/wiki/Stand%E2%80%90Up-1)
 
-Stand-Up 2: https://github.com/UQdeco3500/FifthSense/wiki/Stand%E2%80%90Up-2
+[Stand-Up 2](https://github.com/UQdeco3500/FifthSense/wiki/Stand%E2%80%90Up-2)
 
-Changes to Plan: https://github.com/UQdeco3500/FifthSense/wiki/Changes-to-Design-Plan
+[Changes to Plan](https://github.com/UQdeco3500/FifthSense/wiki/Changes-to-Design-Plan)
 
 
 # Weekly Work
