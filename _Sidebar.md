@@ -12,7 +12,7 @@
 * ### [Instructions](https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions)
 
 
-## [Problem Space / Domain Space](https://github.com/UQdeco3500/FifthSense/wiki#problem-space--domain-space)
+## [Problem Space / Domain](https://github.com/UQdeco3500/FifthSense/wiki#problem-space--domain-space)
 
 
 ## [Design Process](https://github.com/UQdeco3500/FifthSense/wiki#design-process)
