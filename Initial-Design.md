@@ -18,25 +18,25 @@ After searching the literature and getting the results of the interviews, our gr
 
 
 ### Medium-Fidelity Prototype
-* [Reward](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/Reward-1.png)
-* [Daily goals completion](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/Reward.png)
-* [Goal](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/goal.jpg)
-* [Homepage](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/homepage.png)
-* [Login page](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/login.jpg)
-* [Music](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/music.png)
-* [Setting](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/setting.jpg)
-* [Clock for time management chart - Starting](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/clock%20for%20time%20management1.png)
-* [Clock for time management chart - Processing](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/clock%20for%20time%20management2.png)
-* [Clock for time management](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/clock%20for%20time%20management3.png)
+* [Reward](https://github.com/UQdeco3500/FifthSense/wiki/Reward-%E2%80%90-Medium)
+* [Daily goals completion](https://github.com/UQdeco3500/FifthSense/wiki/Daily-goals-completion-%E2%80%90-Medium)
+* [Goal](https://github.com/UQdeco3500/FifthSense/wiki/Goal-%E2%80%90-Medium)
+* [Homepage](https://github.com/UQdeco3500/FifthSense/wiki/Homepage-%E2%80%90-Medium)
+* [Login page](https://github.com/UQdeco3500/FifthSense/wiki/Login-page-%E2%80%90-Medium)
+* [Music](https://github.com/UQdeco3500/FifthSense/wiki/Music-%E2%80%90-Medium)
+* [Setting](https://github.com/UQdeco3500/FifthSense/wiki/Setting-%E2%80%90-Medium)
+* [Clock for time management chart - Starting](https://github.com/UQdeco3500/FifthSense/wiki/Clock-for-time-management-chart-%E2%80%90-Starting-%E2%80%90-Medium)
+* [Clock for time management chart - Processing](https://github.com/UQdeco3500/FifthSense/wiki/Clock-for-time-management-chart-%E2%80%90-Processing-%E2%80%90-Medium)
+* [Clock for time management](https://github.com/UQdeco3500/FifthSense/wiki/Clock-for-time-management-%E2%80%90-Medium)
 
 
 
 ### High-Fidelity Prototype
-* [Activity trace](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/Activity%20trace.png)
-* [Clock - Time management](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/Clock%20-%20Time%20management%200.png)
-* [Dashboard](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/Dashboard.png)
-* [Reward](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/Reward.png)
-* [Login page](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/login.png)
-* [Plan page](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/plan%201.png)
-* [Setting](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/setting.png)
+* [Activity trace](https://github.com/UQdeco3500/FifthSense/wiki/Activity-trace-%E2%80%90-High)
+* [Clock - Time management](https://github.com/UQdeco3500/FifthSense/wiki/Clock-%E2%80%90-Time-management-%E2%80%90-High)
+* [Dashboard](https://github.com/UQdeco3500/FifthSense/wiki/Dashboard-%E2%80%90-High)
+* [Reward](https://github.com/UQdeco3500/FifthSense/wiki/Reward-%E2%80%90-High)
+* [Login page](https://github.com/UQdeco3500/FifthSense/wiki/Login-page-%E2%80%90-High)
+* [Plan page](https://github.com/UQdeco3500/FifthSense/wiki/Plan-page-%E2%80%90-High)
+* [Setting](https://github.com/UQdeco3500/FifthSense/wiki/Setting-%E2%80%90-High)
 
