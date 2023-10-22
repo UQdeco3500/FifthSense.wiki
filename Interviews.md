@@ -1,7 +1,7 @@
 # Overview
 To better study the domain and user ideas. We have used survey and interviews in addition to literature search to understand the user's thoughts.
 # Interview Question & Results
-Interview Script 1
+**Interview Script 1**
 
 Interviewer: Hello! Thank you for participating in this interview. Let's jump right in. How do you typically unwind after studying? Do you prefer playing games or doing something else?
 
@@ -39,7 +39,7 @@ Interviewee: I think it should have features for time management and tracking us
   
   
   
-Interview Script 2  
+**Interview Script 2 ** 
 Interviewer: Hello! It's great to have you here. Let's get started. After studying, how do you usually unwind? Do you prefer playing games or doing something else?
 
 Interviewee: I relax by playing games, watching videos, getting some rest, or doing some exercise.
@@ -76,7 +76,34 @@ Interviewer: That sounds practical. Lastly, what are your thoughts on implementi
 
 Interviewee: I think it's a valuable feature. Sharing achievements can boost confidence and provide a sense of satisfaction, both for oneself and others who see it.
 
+**Interview Script 3**
+Interviewer: After studying, how do you choose to relax? Is it usually through gaming or something else?
 
+Interviewee: I often relax by gaming, watching videos, or hanging out with friends.
+
+Interviewer: How many hours a day do you play games?
+
+Interviewee: It can be half an hour to several hours.
+
+Interviewer: Do you think you are currently experiencing gaming addiction?
+
+Interviewee: I don’t think I am addicted, but there’s a possibility.
+
+
+Interviewer: Under what circumstances do you have stronger self-control? Do you believe listening to white noise can help you control your gaming addiction? What type of white noise?
+
+Interviewee: I have better self-control when I’m focused on something important. Regarding white noise, I don’t think it would help with gaming addiction, but it might help me concentrate while studying.
+
+Interviewer: If you don’t use game addiction-solving software, could you explain why? Do you have any concerns about using such software?
+
+Interviewee: I don’t use it because I haven’t felt the need for it. I’m concerned it might become a distraction from my studies.
+
+
+Interviewer: What do you think about implementing a sharing system where you can share your achievements and potentially increase your motivation?
+
+Interviewee: I think a sharing system could be helpful for accountability and motivation.
+
+Interviewer: Thank you for sharing your insights. Your input is valuable for understanding gaming habits and potential solutions for gaming addiction.
 
 
 
