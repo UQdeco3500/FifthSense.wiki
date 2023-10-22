@@ -1,1 +1,2 @@
-Ethical Considerations and References
+# Ethical Considerations and References
+## Ethical Issues
