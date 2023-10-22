@@ -25,6 +25,6 @@
 ## [Weekly Contribution](https://github.com/UQdeco3500/FifthSense/wiki/Team-Contribution)
 
 
-## [Ethical Considerations and References](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations)
+## [Ethical Considerations](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations)
 
 ## [References](https://github.com/UQdeco3500/FifthSense/wiki/References)
