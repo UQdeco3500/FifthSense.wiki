@@ -12,7 +12,7 @@ After searching the literature and getting the results of the interviews, our gr
 * [Dashboard](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/dashboard.PNG)
 * [Goal](https://github.com/UQdeco3500/FifthSense/wiki/Goal-%E2%80%90-Low)
 * [Login page](https://github.com/UQdeco3500/FifthSense/wiki/Login-page-%E2%80%90Low)
-* [Music](https://github.com/UQdeco3500/FifthSense/wiki/Music-%E2%80%90Low)
+* [Music](https://github.com/UQdeco3500/FifthSense/wiki/Music-%E2%80%90-Low)
 * [Setting](https://github.com/UQdeco3500/FifthSense/wiki/Setting-%E2%80%90-Low)
 
 
