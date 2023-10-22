@@ -9,9 +9,9 @@ After searching the literature and getting the results of the interviews, our gr
 * [Find partners](https://github.com/UQdeco3500/FifthSense/wiki/Find-partners-%E2%80%90-Low)
 * [Reward](https://github.com/UQdeco3500/FifthSense/wiki/Reward-%E2%80%90-Low)
 * [Study room](https://github.com/UQdeco3500/FifthSense/wiki/Study-room-%E2%80%90-Low)
-* [Dashboard](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/dashboard.PNG)
+* [Dashboard](https://github.com/UQdeco3500/FifthSense/wiki/Dashboard-%E2%80%90-Low)
 * [Goal](https://github.com/UQdeco3500/FifthSense/wiki/Goal-%E2%80%90-Low)
-* [Login page](https://github.com/UQdeco3500/FifthSense/wiki/Login-page-%E2%80%90Low)
+* [Login page](https://github.com/UQdeco3500/FifthSense/wiki/Login-page-%E2%80%90-Low)
 * [Music](https://github.com/UQdeco3500/FifthSense/wiki/Music-%E2%80%90-Low)
 * [Setting](https://github.com/UQdeco3500/FifthSense/wiki/Setting-%E2%80%90-Low)
 
