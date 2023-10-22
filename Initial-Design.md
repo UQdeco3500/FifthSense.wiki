@@ -17,7 +17,7 @@ After searching the literature and getting the results of the interviews, our gr
 
 
 
-### Medium-Fidelity Prototype
+### [Medium-Fidelity Prototype](https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0-1&mode=design&t=lqVkCpNEEdYNNdsR-0)
 * [Reward](https://github.com/UQdeco3500/FifthSense/wiki/Reward-%E2%80%90-Medium)
 * [Daily goals completion](https://github.com/UQdeco3500/FifthSense/wiki/Daily-goals-completion-%E2%80%90-Medium)
 * [Goal](https://github.com/UQdeco3500/FifthSense/wiki/Goal-%E2%80%90-Medium)
