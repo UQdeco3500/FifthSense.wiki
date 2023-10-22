@@ -17,6 +17,7 @@ Welcome to the FifthSense wiki!
 
 
 # [Problem & Domain Space](https://github.com/UQdeco3500/FifthSense/wiki/Problem-&-Domain-Space)
+Problem & Domain Space refers to the area of study or focus in which a particular issue or set of issues arises. The "problem" delineates the specific challenges, questions, or areas of concern that need to be addressed, while the "domain space" defines the broader context or setting in which these problems exist. Together, they help in identifying, framing, and addressing challenges in a systematic and context-specific manner. Understanding both elements is crucial for our team aiming to provide effective solutions and develop a resonable prototype.
 
 
 # Design Process
