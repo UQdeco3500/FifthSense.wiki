@@ -9,7 +9,7 @@ Storyboard:
 
 # Prototype Information and Instruction 
 
-* [About Prototyp](https://github.com/UQdeco3500/FifthSense/wiki/About-our-Prototype)
+* [About Prototype](https://github.com/UQdeco3500/FifthSense/wiki/About-our-Prototype)
 
 * [Initial design](https://github.com/UQdeco3500/FifthSense/wiki/Initial_Design)
 
