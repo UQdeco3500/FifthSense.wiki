@@ -2,7 +2,7 @@ Welcome to the FifthSense wiki!
 
 # Promotional Material
 
-* [Poster](https://github.com/UQdeco3500/FifthSense/wiki/Poster)
+* ### [Poster](https://github.com/UQdeco3500/FifthSense/wiki/Poster)
 
 * [Storyboard](https://github.com/UQdeco3500/FifthSense/wiki/Storyboard)
 
