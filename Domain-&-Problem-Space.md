@@ -10,7 +10,7 @@ The field of health and fitness covers a wide range of topics, including physica
 > An often overlooked impact of excessive gaming is its contribution to a sedentary lifestyle. This lack of physical activity can lead to various health issues like obesity, cardiovascular diseases, and muscle degeneration.
 
 ### Problem Space
-> Gaming is a recreational pastime that has become available through technology in the form of apps for mobile devices. Technology is beneficial, but it also has a negative side effect which is addiction. Gaming addiction is a subset of behavioural addiction. Most of the studies indicate that once a person starts gaming continuously, they forget that there's a line between fun or relaxation and addiction. Even though many individuals play video games for fun, addiction can arise when gaming starts to have a negative impact on a person's life and well-being. 
+Gaming is a recreational pastime that has become available through technology in the form of apps for mobile devices. Technology is beneficial, but it also has a negative side effect which is addiction. Gaming addiction is a subset of behavioural addiction. Most of the studies indicate that once a person starts gaming continuously, they forget that there's a line between fun or relaxation and addiction. Even though many individuals play video games for fun, addiction can arise when gaming starts to have a negative impact on a person's life and well-being. 
 
 1. Design and Rewards System:
 > Many games are designed using specific techniques to encourage repetitive play, like daily rewards, streaks, and in-game achievements. These mechanisms can deepen the engagement, often leading players to spend more time in the game than initially intended.
