@@ -17,7 +17,8 @@ After searching the literature and getting the results of the interviews, our gr
 
 
 
-### [Medium-Fidelity Prototype](https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0-1&mode=design&t=lqVkCpNEEdYNNdsR-0) > [Figma Link](https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0-1&mode=design&t=lqVkCpNEEdYNNdsR-0)
+### [Medium-Fidelity Prototype](https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0-1&mode=design&t=lqVkCpNEEdYNNdsR-0) 
+> [Figma Link](https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0-1&mode=design&t=lqVkCpNEEdYNNdsR-0)
 * [Reward](https://github.com/UQdeco3500/FifthSense/wiki/Reward-%E2%80%90-Medium)
 * [Daily goals completion](https://github.com/UQdeco3500/FifthSense/wiki/Daily-goals-completion-%E2%80%90-Medium)
 * [Goal](https://github.com/UQdeco3500/FifthSense/wiki/Goal-%E2%80%90-Medium)
@@ -31,7 +32,8 @@ After searching the literature and getting the results of the interviews, our gr
 
 
 
-### [High-Fidelity Prototype](https://www.figma.com/file/dN5YNL2Y2ILccOFwlKSSky/Fifth-Sense?type=design&node-id=0-1&mode=design&t=atIaorfp0ai211re-0) > [Figma Link](https://www.figma.com/file/dN5YNL2Y2ILccOFwlKSSky/Fifth-Sense?type=design&node-id=0-1&mode=design&t=atIaorfp0ai211re-0)
+### [High-Fidelity Prototype](https://www.figma.com/file/dN5YNL2Y2ILccOFwlKSSky/Fifth-Sense?type=design&node-id=0-1&mode=design&t=atIaorfp0ai211re-0) 
+> [Figma Link](https://www.figma.com/file/dN5YNL2Y2ILccOFwlKSSky/Fifth-Sense?type=design&node-id=0-1&mode=design&t=atIaorfp0ai211re-0)
 * [Activity trace](https://github.com/UQdeco3500/FifthSense/wiki/Activity-trace-%E2%80%90-High)
 * [Clock - Time management](https://github.com/UQdeco3500/FifthSense/wiki/Clock-%E2%80%90-Time-management-%E2%80%90-High)
 * [Dashboard](https://github.com/UQdeco3500/FifthSense/wiki/Dashboard-%E2%80%90-High)
