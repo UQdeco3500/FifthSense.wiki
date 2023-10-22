@@ -1,16 +1,15 @@
 # [FifthSense Home](https://github.com/UQdeco3500/FifthSense/wiki)
-***
+
 
 ## [Promotional Material](https://github.com/UQdeco3500/FifthSense/wiki#promotional-material)
-### [Poster](https://github.com/UQdeco3500/FifthSense/wiki/Poster)
-### [Storyboard](https://github.com/UQdeco3500/FifthSense/wiki/Storyboard)
+### * [Poster](https://github.com/UQdeco3500/FifthSense/wiki/Poster)
+### * [Storyboard](https://github.com/UQdeco3500/FifthSense/wiki/Storyboard)
 
 
 ## [Prototype Information and Instruction](https://github.com/UQdeco3500/FifthSense/wiki#prototype-information-and-instruction)
-### [About Prototype](https://github.com/UQdeco3500/FifthSense/wiki/About-our-Prototype)
-### [Initial design](https://github.com/UQdeco3500/FifthSense/wiki/Initial-Design)
-### [Final design](https://github.com/UQdeco3500/FifthSense/wiki/Final-Design)
-### [Instructions](https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions)
+### * [Initial design](https://github.com/UQdeco3500/FifthSense/wiki/Initial-Design)
+### * [Final design](https://github.com/UQdeco3500/FifthSense/wiki/Final-Design)
+### * [Instructions](https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions)
 
 
 ## [Problem Space / Domain Space](https://github.com/UQdeco3500/FifthSense/wiki#problem-space--domain-space)
