@@ -16,7 +16,7 @@ Welcome to the FifthSense wiki!
 * ### [Instructions](https://github.com/UQdeco3500/FifthSense/wiki/Prototype-Instructions)
 
 
-# Problem Space / Domain Space
+# [Problem & Domain Space](https://github.com/UQdeco3500/FifthSense/wiki/Problem-&-Domain-Space)
 
 
 # Design Process
