@@ -33,11 +33,12 @@ Interviewee: I started off using it quite frequently, but over time, the novelty
 
 Interviewer: That's a common experience. What features do you believe a gaming addiction solution software should have, and which ones would you value the most?
 
-Interviewee: I think it should have features for time management and tracking usage. Also, adding achievement rewards could be helpful. In terms of social features, it could categorize and analyze which games are played most frequently and which ones users want to cut down on, based on their playtime.
-
-
-
-
+Interviewee: I think it should have features for time management and tracking usage. Also, adding achievement rewards could be helpful. In terms of social features, it could categorize and analyze which games are played most frequently and which ones users want to cut down on, based on their playtime.  
+  
+  
+  
+  
+  
 Interview Script 2  
 Interviewer: Hello! It's great to have you here. Let's get started. After studying, how do you usually unwind? Do you prefer playing games or doing something else?
 
