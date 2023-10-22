@@ -6,14 +6,14 @@ After searching the literature and getting the results of the interviews, our gr
 
 ### Low-Fidelity Prototype
 * [Clock for time management](https://github.com/UQdeco3500/FifthSense/wiki/Clock-for-time-management-%E2%80%90-Low)
-* [Find partners](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Find%20partners.PNG)
-* [Reward](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Reward.png)
-* [Study room](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Study%20room.PNG)
+* [Find partners](https://github.com/UQdeco3500/FifthSense/wiki/Find-partners-%E2%80%90-Low)
+* [Reward](https://github.com/UQdeco3500/FifthSense/wiki/Reward-%E2%80%90-Low)
+* [Study room](https://github.com/UQdeco3500/FifthSense/wiki/Study-room-%E2%80%90-Low)
 * [Dashboard](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/dashboard.PNG)
-* [Goal](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/goal.jpg)
-* [Login page](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/login.jpg)
-* [Music](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/music.PNG)
-* [Setting](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/setting.jpg)
+* [Goal](https://github.com/UQdeco3500/FifthSense/wiki/Goal-%E2%80%90-Low)
+* [Login page](https://github.com/UQdeco3500/FifthSense/wiki/Login-page-%E2%80%90Low)
+* [Music](https://github.com/UQdeco3500/FifthSense/wiki/Music-%E2%80%90Low)
+* [Setting](https://github.com/UQdeco3500/FifthSense/wiki/Setting-%E2%80%90-Low)
 
 
 
