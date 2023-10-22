@@ -43,5 +43,8 @@ Our Design revolves around controlling gaming addiction. After doing exemplary r
 * ### [Weekly Contribution](https://github.com/UQdeco3500/FifthSense/wiki/Team-Contribution)
 
 
-# [Ethical Considerations and References](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations-and-References)
+# [Ethical Considerations](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations-and-References)
 We provide an assessment of the ethical risks, impacts, and mitigation measures associated with our application. This includes a comprehensive statement of the potential ethical dilemmas, societal implications, and steps taken to address them in the future.
+
+
+# [References](https://github.com/UQdeco3500/FifthSense/wiki/References)
