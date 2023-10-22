@@ -44,4 +44,4 @@ Plan: https://github.com/UQdeco3500/FifthSense/wiki/Weekly-Plan
 
 
 # [Ethical Considerations and References](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations-and-References)
-We provide an assessment of the ethical risks, impacts, and mitigation measures associated with our application. This includes a comprehensive examination of the potential moral dilemmas, societal implications, and steps taken to address them in the future.
+We provide an assessment of the ethical risks, impacts, and mitigation measures associated with our application. This includes a comprehensive statement of the potential ethical dilemmas, societal implications, and steps taken to address them in the future.
