@@ -27,3 +27,5 @@
 
 
 ## [Ethical Considerations and References](https://github.com/UQdeco3500/FifthSense/wiki/Ethical-Considerations)
+
+## [References](https://github.com/UQdeco3500/FifthSense/wiki/References)
