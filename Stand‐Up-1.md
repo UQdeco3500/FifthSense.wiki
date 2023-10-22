@@ -2,6 +2,6 @@ Our team came up with some paper prototypes outlining the designs for the protot
 
 * ### [Stand-Up 1](https://github.com/UQdeco3500/FifthSense/tree/master/Stand-up%201)
 
-Interviews: https://github.com/UQdeco3500/FifthSense/wiki/Interviews
+* ### [Interviews](https://github.com/UQdeco3500/FifthSense/wiki/Interviews)
 
-Initial Prototype: https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0%3A1&mode=design&t=1rf4YR6GMFmuvh4V-1
+* ### [Initial Prototype](https://www.figma.com/file/nbfv4t0tMYD7rD2hVUfofo/fifth?type=design&node-id=0%3A1&mode=design&t=1rf4YR6GMFmuvh4V-1)
