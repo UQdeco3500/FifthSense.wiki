@@ -1,0 +1,1 @@
+![Setting - High](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/setting.png)
