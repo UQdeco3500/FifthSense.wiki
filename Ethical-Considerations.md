@@ -20,3 +20,12 @@ We would establish clear community rules and oversight mechanisms to ensure a po
 Empower users with the choice to use the application and how they use it, avoiding excessive intervention. Additionally, they can decide which personal data could be collected, or whether be traced activities.  
 5. Mental pressure  
 Provide mental health resources and links, encouraging users to seek professional mental health support. Besides, offer balanced information, emphasizing the importance of healthy gaming habits would be more acceptable.  
+### Implication  
+1. Self Growth  
+Assisting university students in effectively managing their gaming time enables them to focus more on their studies, thereby improving academic performance. Additionally, by helping users balance gaming with other activities, the app encourages them to engage in beneficial pursuits such as exercise, socialization, and learning, which promotes Healthy Growth. Finally, assisting users in overcoming the challenges of gaming addiction reduces the risk of mental health issues such as anxiety and depression.
+2. Social Interaction  
+Sharing experiences and mutual support in the chat room fosters a supportive community, encouraging interaction and exchange among users.  
+3. Family Relationships  
+By managing gaming time, users may have more time to interact with their families, strengthening familial bonds.  
+4. Educational Significance  
+By providing information about gaming addiction and its effects, users can gain a better understanding of the issue, potentially leading to changed attitudes and behaviours.
