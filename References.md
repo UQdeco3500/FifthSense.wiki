@@ -1,0 +1,3 @@
+Zhu, Y. (2023). The Influence Factors and Intervention of Children’s Gaming Addiction. In SHS Web of Conferences (Vol. 157, p. 01027). EDP Sciences.
+
+Asiri, Y. A., Millard, D. E., & Weal, M. J. (2021). Assessing the Impact of Engagement and Real-Time Feedback in a Mobile Behavior Change Intervention for Supporting Critical Thinking in Engineering Research Projects. IEEE Transactions on Learning Technologies, 14(4), 445-459.
