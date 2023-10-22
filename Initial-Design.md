@@ -1,4 +1,8 @@
+### Overview
+
 After searching the literature and getting the results of the interviews, our group started to design the paper prototype.  
+
+
 
 ### Low-Fidelity Prototype
 * [Clock for time management](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/Clock%20for%20time%20management.png)
@@ -11,6 +15,8 @@ After searching the literature and getting the results of the interviews, our gr
 * [Music](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/music.PNG)
 * [Setting](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Low-Fidelity%20Prototype/setting.jpg)
 
+
+
 ### Medium-Fidelity Prototype
 * [Reward](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/Reward-1.png)
 * [Daily goals completion](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/Reward.png)
@@ -22,6 +28,8 @@ After searching the literature and getting the results of the interviews, our gr
 * [Clock for time management chart - Starting](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/clock%20for%20time%20management1.png)
 * [Clock for time management chart - Processing](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/clock%20for%20time%20management2.png)
 * [Clock for time management](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/Medium-Fidelity%20Prototype/clock%20for%20time%20management3.png)
+
+
 
 ### High-Fidelity Prototype
 * [Activity trace](https://github.com/UQdeco3500/FifthSense/blob/master/Prototype/hi-fi/Activity%20trace.png)
