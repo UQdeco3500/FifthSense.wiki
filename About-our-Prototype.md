@@ -1,1 +1,0 @@
-The prototype covers these areas and features 
