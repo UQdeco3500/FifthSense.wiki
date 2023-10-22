@@ -1,10 +1,8 @@
 # [FifthSense Home](https://github.com/UQdeco3500/FifthSense/wiki)
-
+***
 
 ## [Promotional Material](https://github.com/UQdeco3500/FifthSense/wiki#promotional-material)
-### 
-***
-[Poster](https://github.com/UQdeco3500/FifthSense/wiki/Poster)
+### [Poster](https://github.com/UQdeco3500/FifthSense/wiki/Poster)
 ### [Storyboard](https://github.com/UQdeco3500/FifthSense/wiki/Storyboard)
 
 
