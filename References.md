@@ -6,6 +6,6 @@
 
 For the chat code:
 
-• https://gabrielpulga.medium.com/building-a-real-time-chat-application-with-spring-boot-and-websocket-4ad1c68ee217
+* https://gabrielpulga.medium.com/building-a-real-time-chat-application-with-spring-boot-and-websocket-4ad1c68ee217
 
-• https://github.com/gabrielpulga/spring-boot-websocket
+* https://github.com/gabrielpulga/spring-boot-websocket
