@@ -1,5 +1,5 @@
 
-### WEEK 6：Team Formation: Team Charter
+### WEEK 6: Team Formation: Team Charter
 
 Highlights of the Week:
 
@@ -27,7 +27,7 @@ The conclusion of Week 6 marks the dawn of a new beginning. With our team now es
 
 The experiences of this week have underscored the incredible potential of collaboration and creation, filling us with hope for the future. With the first step taken, we stand at the threshold of countless possibilities.
 
-### WEEK 7： Project Updates and Investigation Planning
+### WEEK 7: Project Updates and Investigation Planning
 
 Highlights of the Week:
 
